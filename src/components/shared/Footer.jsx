@@ -40,7 +40,7 @@ export default function Footer() {
         <div className="space-y-5">
           <div className="bg-white p-3 rounded-lg inline-block shadow-md">
             <Image
-              src="/Images/logo.png"
+              src="/Images/logotm.png"
               alt="Chakra Financial Services"
               width={150}
               height={60}
