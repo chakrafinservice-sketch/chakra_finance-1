@@ -155,7 +155,7 @@ export default function Footer() {
           © {new Date().getFullYear()} Chakra Financial Services. All rights reserved.
         </div>
         <div className="pt-3 lg:pt-0">
-          Design & Developed by <a href="https://www.ssdtechinfra.com/" target="_blank">SSD Techinfras</a>
+          Design & Developed by <a href="https://www.ssdtechinfra.com/" target="_blank">SSD Techinfra</a>
         </div>
       </div>
     </footer>
