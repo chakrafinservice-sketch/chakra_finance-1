@@ -114,7 +114,18 @@ export const metadata = {
     "company registration india",
   ],
   metadataBase: new URL("https://www.chakrafinances.com"),
+
+  authors: [
+    {
+      name: "SSD TechInfra",
+      url: "https://www.ssdtechinfra.com",
+    },
+  ],
+
+  creator: "SSD TechInfra",
 };
+
+
 
 export default function RootLayout({ children }) {
   return (
